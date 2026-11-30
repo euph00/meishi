@@ -973,6 +973,8 @@ img { display: block; }
 .event-list__date time { font: inherit; }
 .event-list__date small {
   flex-basis: 100%;
+  /* Cross-month ranges can wrap without reducing the date's type size. */
+  white-space: normal;
   margin-top: 7px;
   color: var(--ink);
   font: 600 13px/1.2 var(--mono);
