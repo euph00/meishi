@@ -31,7 +31,7 @@ test('canonical upcoming and past lists are inline, ordered with upcoming expand
   assert.equal((upcoming.match(/class="event-list__event"/g) ?? []).length, content.ticker.length);
   const expected = [...content.ticker].sort((a,b) => a.date.localeCompare(b.date));
   const titles = [...upcoming.matchAll(/class="event-list__title"[^>]*>([^<]+)</g)].map(x=>x[1]);
-  assert.deepEqual(titles, expected.map(x=>x.title.replaceAll('&', '&amp;')));
+  assert.deepEqual(titles, expected.map(x=>x.title.replaceAll('&', '&amp;').replaceAll('"', '&quot;')));
   const renderedDates = [...upcoming.matchAll(/class="event-list__event">([\s\S]*?)<\/li>/g)]
     .map(([, row]) => [...row.matchAll(/<time datetime="([^"]+)"/g)].map(([, date]) => date));
   assert.deepEqual(renderedDates, expected.map(({date, endDate}) => endDate ? [date, endDate] : [date]));
