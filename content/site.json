@@ -6,11 +6,6 @@
   },
   "ticker": [
     {
-      "title": "MiD WEEKDAY M@STERS Vol.3",
-      "date": "2026-12-23",
-      "endsAt": "2026-12-23T23:00:00+09:00"
-    },
-    {
       "title": "飯田ヒカルのヒカROOM Route OKINAWA リリースイベント（東京）",
       "date": "2026-12-27"
     },
@@ -136,6 +131,11 @@
     {
       "title": "tuki. × 星街すいせい「星降る晩餐会」",
       "date": "2026-12-20"
+    },
+    {
+      "title": "MiD WEEKDAY M@STERS Vol.3",
+      "date": "2026-12-23",
+      "endsAt": "2026-12-23T23:00:00+09:00"
     }
   ],
   "contacts": [
