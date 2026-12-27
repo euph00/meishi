@@ -6,10 +6,6 @@
   },
   "ticker": [
     {
-      "title": "飯田ヒカルのヒカROOM Route OKINAWA リリースイベント（東京）",
-      "date": "2026-12-27"
-    },
-    {
       "title": "コミックマーケットC109",
       "date": "2026-12-29",
       "endDate": "2026-12-31"
@@ -136,6 +132,10 @@
       "title": "MiD WEEKDAY M@STERS Vol.3",
       "date": "2026-12-23",
       "endsAt": "2026-12-23T23:00:00+09:00"
+    },
+    {
+      "title": "飯田ヒカルのヒカROOM Route OKINAWA リリースイベント（東京）",
+      "date": "2026-12-27"
     }
   ],
   "contacts": [
