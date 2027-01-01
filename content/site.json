@@ -6,12 +6,6 @@
   },
   "ticker": [
     {
-      "title": "COUNTDOWN AKIHABARA 26-27",
-      "date": "2026-12-31",
-      "endDate": "2027-01-01",
-      "endsAt": "2027-01-01T04:00:00+09:00"
-    },
-    {
       "title": "上月せれな NEW YEAR LIVE 2027",
       "date": "2027-01-01",
       "endsAt": "2027-01-01T17:00:00+09:00"
@@ -136,6 +130,12 @@
       "title": "コミックマーケットC109",
       "date": "2026-12-29",
       "endDate": "2026-12-31"
+    },
+    {
+      "title": "COUNTDOWN AKIHABARA 26-27",
+      "date": "2026-12-31",
+      "endDate": "2027-01-01",
+      "endsAt": "2027-01-01T04:00:00+09:00"
     }
   ],
   "contacts": [
